@@ -32,7 +32,7 @@ from aiogram.types import (
 # ==========================================================
 # НАСТРОЙКИ — впишите свои значения (или задайте переменные окружения)
 # ==========================================================
-BOT_TOKEN = os.getenv("TG_BOT_TOKEN", "9093773730:AAEIIsLT8XZ50Pw6EU1a1GpLYput9sLXqyU")
+BOT_TOKEN = os.getenv("BOT_TOKEN", os.getenv("TG_BOT_TOKEN", "9093773730:AAEIIsLT8XZ50Pw6EU1a1GpLYput9sLXqyU"))
 
 # Домен сайта. Ниже — punycode-запись домена аис-образование.рф
 SITE_API_URL = os.getenv("SITE_API_URL", "https://xn----7sbabaj0b2ag3a0a5c2d.xn--p1ai")
